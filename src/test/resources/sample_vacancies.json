@@ -1,0 +1,59 @@
+{
+  "items": [
+    {
+      "id": "12345",
+      "name": "Test Java Developer",
+      "employer": {
+        "name": "Test Employer 1"
+      },
+      "salary": {
+        "from": 100000,
+        "to": 150000,
+        "currency": "RUR"
+      },
+      "alternate_url": "https://hh.ru/vacancy/12345",
+      "snippet": {
+        "requirement": "Java, Spring",
+        "responsibility": "Develop backend services"
+      }
+    },
+    {
+      "id": "67890",
+      "name": "Test Python Developer",
+      "employer": {
+        "name": "Test Employer 2"
+      },
+      "salary": null,
+      "alternate_url": "https://hh.ru/vacancy/67890",
+      "snippet": {
+        "requirement": "Python, Django",
+        "responsibility": "Develop web applications"
+      }
+    },
+    {
+      "id": "11223",
+      "name": "Data Scientist",
+      "employer": {
+        "name": "Test Employer 3"
+      },
+      "salary": {
+        "from": 200000,
+        "to": null,
+        "currency": "RUR"
+      },
+      "experience": {
+        "id": "noExperience",
+        "name": "Нет опыта"
+      },
+      "alternate_url": "https://hh.ru/vacancy/11223",
+      "snippet": {
+        "requirement": "Python, Pandas, ML",
+        "responsibility": "Analyze data"
+      }
+    }
+  ],
+  "found": 3,
+  "pages": 1,
+  "page": 0,
+  "per_page": 20
+}

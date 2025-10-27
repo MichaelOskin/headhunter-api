@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<parameters>
+    <parameter apiName="text" fieldName="text" />
+    <parameter apiName="area" fieldName="area" />
+    <parameter apiName="salary" fieldName="salary" />
+    <parameter apiName="currency" fieldName="currency" />
+    <parameter apiName="only_with_salary" fieldName="onlyWithSalary" />
+    <parameter apiName="experience" fieldName="experience" />
+    <parameter apiName="schedule" fieldName="schedule" />
+    <parameter apiName="employment" fieldName="employment" />
+    <parameter apiName="page" fieldName="page" />
+    <parameter apiName="per_page" fieldName="perPage" />
+</parameters>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<fields>
+    <field name="id" header="ID"/>
+    <field name="name" header="Name"/>
+    <field name="employer.name" header="Employer"/>
+    <field name="salary.from" header="Salary From"/>
+    <field name="salary.to" header="Salary To"/>
+    <field name="salary.currency" header="Currency"/>
+    <field name="alternate_url" header="URL"/>
+    <field name="snippet.requirement" header="Requirements"/>
+    <field name="snippet.responsibility" header="Responsibilities"/>
+</fields>

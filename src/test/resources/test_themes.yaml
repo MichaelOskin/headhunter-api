@@ -1,0 +1,7 @@
+Backend:
+  - java
+  - kotlin
+
+DevOps:
+  - docker
+  - kubernetes
